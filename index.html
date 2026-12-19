@@ -1,1 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Smart Biz Assistant</title>
 
+<style>
+body{
+    font-family: Arial, sans-serif;
+    background: linear-gradient(135deg,#0f172a,#2563eb);
+    color:white;
+    text-align:center;
+    padding:40px;
+}
+
+.container{
+    max-width:500px;
+    margin:auto;
+    background:white;
+    color:#111;
+    padding:30px;
+    border-radius:20px;
+    box-shadow:0 0 20px black;
+}
+
+h1{
+    color:#2563eb;
+}
+
+button{
+    background:#2563eb;
+    color:white;
+    border:none;
+    padding:12px 25px;
+    margin:10px;
+    border-radius:10px;
+    cursor:pointer;
+    font-size:16px;
+}
+
+button:hover{
+    background:#1d4ed8;
+}
+
+#result{
+    margin-top:20px;
+    font-weight:bold;
+}
+</style>
+
+</head>
+
+<body>
+
+<div class="container">
+
+<h1>🤖 Smart Biz Assistant</h1>
+
+<p>AI powered productivity assistant for small businesses</p>
+
+<button onclick="businessIdea()">Generate Business Idea</button>
+
+<button onclick="productivity()">Improve Productivity</button>
+
+<p id="result"></p>
+
+</div>
+
+
+<script>
+
+function businessIdea(){
+document.getElementById("result").innerHTML =
+"💡 Idea: Use AI tools to automate customer support and inventory management.";
+}
+
+
+function productivity(){
+document.getElementById("result").innerHTML =
+"🚀 Productivity Tip: Track tasks, automate reports and reduce manual work using AI.";
+}
+
+</script>
+
+
+</body>
+</html>
